@@ -33,3 +33,6 @@ doc/api/
 !.kimi-code/skills/
 .kimi-code/skills/*
 !.kimi-code/skills/speckit-*/
+
+# Tracked Spec Kit extensions & workaround records
+!.workarounds/
